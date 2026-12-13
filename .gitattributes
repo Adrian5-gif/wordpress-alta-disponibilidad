@@ -1,0 +1,6 @@
+# Los ficheros de texto siempre con saltos de línea de Linux (LF),
+# aunque se clone el repositorio en Windows. Si no, los scripts fallan en la máquina.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.mp4 binary
